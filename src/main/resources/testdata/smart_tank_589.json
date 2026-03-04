@@ -1,0 +1,9 @@
+{
+  "testName": "HP Smart Tank 589 - Add to Cart",
+  "searchTerm": "HP smart tank",
+  "minSearchResultCount": 1,
+  "productNameContains": "Smart Tank 589",
+  "quantity": 2,
+  "expectedCartQuantity": 2,
+  "cartItemNameContains": "Smart Tank 589"
+}
